@@ -147,6 +147,7 @@ p { margin: 0 0 1.15rem; }
 .news-cover img { width: min(100%, 20rem); height: auto; margin-inline: auto; }
 .figure-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
 .figure-pair figure { margin: 0; }
+.agu-photo img { height: auto; }
 .publication-list, .news-list { list-style: none; margin: 0; padding: 0; }
 .publication-list li { position: relative; padding: 1.35rem 1rem 1.35rem 3.5rem; border-bottom: 1px solid var(--line); }
 .pub-number { position: absolute; top: 1.4rem; left: .25rem; width: 2rem; color: var(--label); font-size: 0.845rem; font-weight: 700; text-align: right; }
